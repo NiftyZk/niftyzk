@@ -14,8 +14,8 @@
   "author": "StrawberryChocolateFudge",
   "license": "MIT",
   "dependencies": {
-    "@npmcli/package-json": "^5.2.0",
-    "axios": "^1.7.2",
+    "@npmcli/package-json": "^5.2.1",
+    "axios": "^1.22.0",
     "bfj": "^8.0.0",
     "chalk": "^4.1.2",
     "circom_tester": "^0.0.20",
@@ -23,26 +23,26 @@
     "circomlibjs": "^0.1.7",
     "cli-progress": "^3.12.0",
     "commander": "^12.1.0",
-    "conf": "^13.0.1",
-    "cookie-parser": "^1.4.6",
-    "cors": "^2.8.5",
-    "express": "^4.19.2",
+    "conf": "^13.1.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^4.22.3",
     "ffjavascript": "^0.3.0",
-    "figlet": "^1.7.0",
-    "helmet": "^7.1.0",
-    "inquirer": "^10.0.1",
+    "figlet": "^1.13.0",
+    "helmet": "^7.2.0",
+    "inquirer": "^10.2.2",
     "logplease": "^1.2.15",
-    "morgan": "^1.10.0",
-    "openai": "^5.12.2",
+    "morgan": "^1.12.1",
+    "openai": "^5.23.2",
     "password-prompt": "^1.1.3",
     "progress": "^2.0.3",
-    "snarkjs": "^0.7.4",
-    "socket.io": "^4.7.5",
-    "ws": "^8.18.0"
+    "snarkjs": "^0.7.6",
+    "socket.io": "^4.8.4",
+    "ws": "^8.23.2"
   },
   "devDependencies": {
     "jest": "^29.7.0",
-    "mocha": "^10.6.0"
+    "mocha": "^10.8.2"
   },
   "bin": {
     "niftyzk": "bin/niftyzk"
